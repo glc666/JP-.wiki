@@ -18,6 +18,44 @@ URI：/v1/user/signin? mobile= {mobile}＆smsCode= {smsCode}
 | ------------- |:------------- | :-----   | :-----: |
 | mobile	|int		|手机号码   |    是   |
 | smsCode       |int            |手机验证码 |    是   |
+
+### 用户充值
+#### 流程描述
+     a.......
+#### 用户充值请求
+``` javascript
+URI：/v1/product/recharge? amount= {amount} 
+```
+请求方式：**post**
+请求参数：
+
+| 参数名         | 类型        | 说明       | 是否必需 |
+| -------------  |:------------- | :-----   | :-----: |
+|rechargeId		|int	 	|	充值ID	|是|
+|userId			|int	 	|	用户ID	|是|
+|amount			|decimal	|	充值金额|是|
+|rechargeType	|int		|	充值渠道|是|
+|status			|int		|	充值状态|是|
+|optTime		|datetime|	|	交易时间|是|
+
+
+### 用户购买
+#### 流程描述
+     a.......
+#### 用户购买商品请求
+``` javascript
+URI：/v1/product/buy? productId= {productId} & count ={count}
+```
+请求方式：**post**
+请求参数：
+| 参数名         | 类型        | 说明       | 是否必需 |
+| -------------  |:------------- | :-----   | :-----: |
+|transactionId	|int		| 交易id	|是|
+|productId		|int		| 商品id	|是|
+|userId			|int		| 用户id	|是|
+|count			|int		| 出价次数	|是|
+|optTime		|datetime	| 交易时间	|是|
+
 			
 ## 2.后台业务
 ### 商品发布
@@ -47,3 +85,7 @@ URI：/v1/product/createProduct? producct = {product}
 |isdiffBuy |int	 |是否支持差价购买  |  是   |
 |backCoin |decimal |退币比例  |  是   |
 |state	 |bigint |商品状态(0:待审核，1：审核通过，2：审核未通过，3，已结束)		|  是   |
+
+
+
+
