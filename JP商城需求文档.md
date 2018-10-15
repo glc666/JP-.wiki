@@ -29,6 +29,7 @@ URI：/v1/product/createProduct? producct = {product}
 ```
 请求方式：**post**
 请求参数：
+
 | 参数名         | 类型        | 说明       | 是否必需 |
 | -------------  |:------------- | :-----   | :-----: |
 |productId	 |int	  |商品id  |  是   |
