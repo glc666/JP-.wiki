@@ -31,17 +31,17 @@ URI：/v1/product/createProduct? producct = {product}
 请求参数：
 | 参数名         | 类型        | 说明       | 是否必需 |
 | ------------- |:------------- | :-----   | :-----: |
-|productId			|int	 	    |商品id				 |  是   |
-|productName		|	varchar		|商品名称			 |  是   |
-|productPrice		|decimal		|商品市场价格		 |  是   |
-|purchasePrice		|decimal		|采购价格			 |  是   |
-|productDescribe	|	varchar		|商品描述			 |  是   |
-|startPrice			|decimal		|起拍价格			 |  是   |
-|currentPrice		|decimal		|当前价格			 |  是   |
-|priceIncrease		|decimal		|加价幅度			 |  是   |
-|poundage			|int			|手续费（拍币/次）	 |  是   |
-|startTime			|datetime		|开始时间			 |  是   |
-|countdown			|int			|竞拍倒计时			 |  是   |
-|isdiffBuy			|int			|是否支持差价购买	 |  是   |
-|backCoin			|decimal		|退币比例			 |  是   |
-|state				|bigint			|商品状态(0:待审核，1：审核通过，2：审核未通过，3，已结束)		|  是   |
+|productId	 |int	  |商品id  |  是   |
+|productName	 | String |商品名称  |  是   |
+|productPrice	 |decimal |商品市场价格	  |  是   |
+|purchasePrice	 |decimal |采购价格  |  是   |
+|productDescribe | varchar	 |商品描述  |  是   |
+|startPrice  |decimal  |起拍价格	  |  是   |
+|currentPrice	 |decimal |当前价格  |  是   |
+|priceIncrease	 |decimal |加价幅度	  |  是   |
+|poundage |int |手续费（拍币/次）  |  是   |
+|startTime |datetime |开始时间  |  是   |
+|countdown |int	 |竞拍倒计时  |  是   |
+|isdiffBuy |int	 |是否支持差价购买  |  是   |
+|backCoin |decimal |退币比例  |  是   |
+|state	 |bigint |商品状态(0:待审核，1：审核通过，2：审核未通过，3，已结束)		|  是   |
