@@ -22,7 +22,7 @@ URI：/v1/user/signin? mobile= {mobile}＆smsCode= {smsCode}
 ## 2.后台业务
 ### 商品发布
 #### 流程描述
-     a.用户在商品录入页面输入商品名称
+     a.用户在商品录入页面输入商品信息
 #### 商品发布
 ``` javascript
 URI：/v1/product/createProduct? producct = {product} 
@@ -39,7 +39,8 @@ URI：/v1/product/createProduct? producct = {product}
 |productDescribe | varchar	 |商品描述  |  是   |
 |startPrice  |decimal  |起拍价格	  |  是   |
 |currentPrice	 |decimal |当前价格  |  是   |
-|priceIncrease	 |decimal |加价幅度	  |  是   |
+|priceIncrease	 |decimal |收益百分比	  |  是   |
+|transactionPrice|decimal |成交价格	  |  是   |
 |poundage |int |手续费（拍币/次）  |  是   |
 |startTime |datetime |开始时间  |  是   |
 |countdown |int	 |竞拍倒计时  |  是   |
